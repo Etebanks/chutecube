@@ -1,0 +1,6 @@
+{
+  "name": "ChuteCube: Sky Ascent",
+  "description": "An arcade sky-runner where you control an ascending parachute to capture energy tiles and construct your core cube. Balance speed, precision, and spatial skill to stabilize the sky.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
